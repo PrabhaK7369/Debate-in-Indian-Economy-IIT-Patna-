@@ -1,5 +1,4 @@
-# Debate 3-in-Indian-Economy-IIT-Patna- Simulateion
-<!DOCTYPE html>
+# Debate 3-in-Indian-Economy-IIT-Patna- Simulataion
 <html lang="en">
 <head>
   <meta charset="UTF-8">
