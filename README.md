@@ -1,4 +1,4 @@
-# Debate 3-in-Indian-Economy-IIT-Patna- Simulataion
+# Debate 3-Growth and Development Under Different Policy Regimes- Simulataion
 <html lang="en">
 <head>
   <meta charset="UTF-8">
